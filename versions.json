@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "products": {
+    "cv_lib": {
+      "version": "1.2.2",
+      "changelog": "Current CV-LIB release."
+    },
+    "cartel_heist": {
+      "version": "1.0.0-dev.1",
+      "minimumLibVersion": "1.2.2",
+      "published": false,
+      "changelog": "Development build."
+    }
+  }
+}
