@@ -7,7 +7,7 @@
     },
     "cartel_heist": {
       "version": "1.0.0-dev.1",
-      "minimumLibVersion": "1.2.2",
+      "minimumLibVersion": "1.0.0",
       "published": false,
       "changelog": "Development build."
     }
